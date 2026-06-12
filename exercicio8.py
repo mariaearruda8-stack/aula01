@@ -1,0 +1,8 @@
+metros = float(input("Digite uma distância em metros: "))
+print(f"A distância de {metros}m corresponde a:")
+print(f"{metros / 1000}Km")
+print(f"{metros / 100}Hm")
+print(f"{metros / 10}Dam")
+print(f"{metros * 10}dm")
+print(f"{metros * 100}cm")
+print(f"{metros * 1000}mm")
